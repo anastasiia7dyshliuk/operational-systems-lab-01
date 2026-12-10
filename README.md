@@ -17,10 +17,17 @@
 │   └── readings-renamed.txt
 ├── reports/
 │   └── report.txt
+├── lab01.sh
 └── setup.sh
 ```
 
 ## Хід роботи
+
+Усі кроки 1, 3–6 відтворює сценарій [`lab01.sh`](lab01.sh):
+
+```bash
+./lab01.sh
+```
 
 ### Крок 1. Середовище
 
